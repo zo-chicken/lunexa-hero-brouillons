@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,47966,a=>{"use strict";a.s(["f",0,function(){try{if("on"===localStorage.getItem("lx-motion"))return!1}catch{}return matchMedia("(prefers-reduced-motion: reduce)").matches}])}]);
